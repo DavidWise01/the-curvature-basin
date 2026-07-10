@@ -1,0 +1,18 @@
+{
+  "badge": "DLW-THE_CURVATURE_BASIN",
+  "name": "THE BASIN · the tangent is the weak field",
+  "universe": "ARTIFICIAL INTELLIGENCE",
+  "moniker": "⟦THE BASIN · the tangent is the weak field:the-curvature-basin:4957c0⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "4957c0f3414310373ace524c1f43357330db934ac989d33475ea84a0e8d42c9f",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 1191,
+    "prev": "712e7ac76727a4817ed52d4d90abc7ad5843646f2934abaf11b1bf139a257e79",
+    "link": "ed4b3ae106f5710aa7b4a59e94fdab061056f9555708051e0449990f26a35689",
+    "head": "324d76a71627b993d22bc11c1290d4d2fd4b411ba959c6e859c3f0a71c1f72dc",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
+}
